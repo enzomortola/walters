@@ -1,0 +1,62 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Compilación y caché (Vite / TypeScript)
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+.vite/
+.cache/
+
+# Variables de entorno y secretos
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Sistema Operativo (Windows / macOS / Linux)
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editores e IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Testing y cobertura
+coverage/
+.nyc_output/
+
+# Assets locales pesados (videos, pistas de audio y fotografías locales)
+public/assets/
+src/assets/
+assets/
+
+# Archivos pesados de sesiones de audio / DAW (evita subir proyectos crudos por error)
+*.aaf
+*.omf
+*.ptx
+*.rpp
+*.als
+*.logicx
